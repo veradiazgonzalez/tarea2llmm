@@ -1,0 +1,22 @@
+/* estilos.css */
+a {
+    color: rgb(132, 0, 255); /* Enlaces no visitados */
+}
+
+a:visited {
+    color:rgb(132, 0, 255); /* Enlaces visitados */
+
+}
+
+h1 {
+    color:rgb(132, 0, 255); /* Título principal */
+    font-family: 'Helvetica Neue', sans-serif; /* Fuente para el título */
+}
+
+h2 {
+    color:rgb(132, 0, 255); /* Subtítulo */
+}
+
+p {
+    font-family: 'Helvetica Neue', sans-serif; /* Fuente para los párrafos */
+}
